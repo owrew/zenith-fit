@@ -1,0 +1,41 @@
+{
+  "version": "7",
+  "dialect": "mysql",
+  "entries": [
+    {
+      "idx": 0,
+      "version": "5",
+      "when": 1775213171694,
+      "tag": "0000_mature_ego",
+      "breakpoints": true
+    },
+    {
+      "idx": 1,
+      "version": "5",
+      "when": 1775213386382,
+      "tag": "0001_volatile_may_parker",
+      "breakpoints": true
+    },
+    {
+      "idx": 2,
+      "version": "5",
+      "when": 1781294704710,
+      "tag": "0002_numerous_gamma_corps",
+      "breakpoints": true
+    },
+    {
+      "idx": 3,
+      "version": "5",
+      "when": 1781300261309,
+      "tag": "0003_fair_donald_blake",
+      "breakpoints": true
+    },
+    {
+      "idx": 4,
+      "version": "5",
+      "when": 1781321889726,
+      "tag": "0004_chunky_doctor_strange",
+      "breakpoints": true
+    }
+  ]
+}
